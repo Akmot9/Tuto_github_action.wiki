@@ -6,6 +6,7 @@ Ce Wiki est destiné à fournir un guide complet sur l'utilisation de GitHub Act
 
 - [Introduction](https://github.com/Akmot9/Tuto_github_action/wiki/Introduction)
 - [Prérequis](https://github.com/Akmot9/Tuto_github_action/wiki/Prérequis)
+- [Les-bases-de-github-action](https://github.com/Akmot9/Tuto_github_action/wiki/Les-bases-de-github-action)
 - [Configuration initiale](https://github.com/Akmot9/Tuto_github_action/wiki/Configuration-initiale)
 - [Syntaxe de GitHub Actions](https://github.com/Akmot9/Tuto_github_action/wiki/Syntaxe-de-GitHub-Actions)
 - [Utilisation d'actions existantes](https://github.com/Akmot9/Tuto_github_action/wiki/Utilisation-d'actions-existantes)

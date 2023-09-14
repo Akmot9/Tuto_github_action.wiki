@@ -4,14 +4,16 @@ Bienvenue sur le Wiki de Tuto_github_action ! Ce guide a pour objectif de vous p
 
 La qualité du logiciel peut être évaluée sous plusieurs angles. Chaque dimension de qualité a des types de tests associés qui aident à mesurer et à améliorer cette qualité spécifique. Voici un aperçu des dimensions de qualité que nous aborderons :
 
-- **Efficacité**: Mesurée à l'aide de "Unit Tests"
-- **Fonctionnalité**: Évaluée à travers des "Load Tests"
-- **Disponibilité**: Mesurée par des "Resilience Tests"
-- **Maintenabilité**: Évaluée grâce à une "Documentation" appropriée
-- **Usabilité**: Mesurée par des "UX Tests"
-- **Sécurité**: Évaluée à l'aide de tests de sécurité comme "SAST, DAST, Pen Tests"
-- **Portabilité**: Mesurée à travers des "A/B Tests"
-- **Compatibilité**: Évaluée à l'aide de "System Tests"
+| Dimension de Qualité  | Tests Associés              |
+|----------------------|-----------------------------|
+| Efficacité            | Unit Test                   |
+| Fonctionnalité        | Load Tests                  |
+| Disponibilité         | Resilience Tests            |
+| Maintenabilité        | Documentation               |
+| Usabilité             | UX Tests                    |
+| Sécurité              | SAST, DAST, Pen Tests       |
+| Portabilité           | A/B Tests                   |
+| Compatibilité         | System Tests                |
 
 Dans ce Wiki, nous aborderons chacune de ces dimensions en détail et fournirons des guides étape par étape pour mettre en place des workflows de tests dans GitHub Actions. Vous apprendrez comment configurer votre environnement, écrire des fichiers de workflow, utiliser des actions existantes, et même créer vos propres actions personnalisées pour des tests plus spécifiques.
 
